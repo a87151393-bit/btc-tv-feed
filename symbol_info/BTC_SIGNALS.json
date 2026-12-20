@@ -1,0 +1,14 @@
+{
+  "symbol": ["BTC_SIGNALS"],
+  "description": ["BTC ML and Orderbook Signals"],
+  "exchange-listed": "SEED",
+  "exchange-traded": "SEED",
+  "minmovement": 1,
+  "minmov2": 0,
+  "pricescale": 100,
+  "has-dwm": true,
+  "has-intraday": true,
+  "type": "crypto",
+  "timezone": "Etc/UTC",
+  "session-regular": "24x7"
+}
